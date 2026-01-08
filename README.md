@@ -13,12 +13,12 @@ This paradigm shift significantly improves interpretability, reducing the need f
 	pandas 2.1.4
 	requests  2.31.0 
 	tiktoken 0.12.0
-  tokenizers 0.19.1
-  python-louvain 0.11
-  networkx 2.4
-  tqdm 4.28.1
-  pandas 0.23.4
-  texttable 1.5.0 
+	tokenizers 0.19.1
+	python-louvain 0.11
+	networkx 2.4
+	tqdm 4.28.1
+	pandas 0.23.4
+	texttable 1.5.0 
 
 # Datasets
 - Gene Ontology: contain 1000 gene sets from the GO:BP branch of the gene ontology database
